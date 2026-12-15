@@ -1,0 +1,2950 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Doña Elena Morales · Revisión Personal de Palma y Guía de Fe en Casa</title>
+  <meta name="description" content="Conoce a Doña Elena Morales (Puebla, MX). Revisión gratuita y confidencial de las líneas de tu palma derecha por WhatsApp. 100% fe, oración limpia y apertura de caminos." />
+  <style>
+    :root {
+      /* Editorial Warmth + Software Precision Tokens */
+      --bg: #F7F3EC;
+      --bg-elevated: #FFFFFF;
+      --bg-subtle: #EFE8DC;
+      --ink: #1C1612;
+      --ink-secondary: #5C5046;
+      --ink-tertiary: #8A7C6F;
+      --border: rgba(34, 24, 16, 0.10);
+      --border-strong: rgba(34, 24, 16, 0.18);
+
+      --gold: #9A6F2B;
+      --gold-soft: #FBF5E8;
+      --gold-border: rgba(154, 111, 43, 0.26);
+
+      --crimson: #C52F24;
+      --crimson-soft: #FDF1F0;
+
+      --wpp: #1B9A50;
+      --wpp-hover: #158041;
+      --wpp-header: #008069;
+      --wpp-canvas: #EFEAE2;
+      --wpp-out: #D9FDD3;
+      --wpp-tick: #53BDEB;
+
+      /* Emil Kowalski / Apple Fluid Motion Tokens */
+      --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+      --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
+      --ease-drawer: cubic-bezier(0.32, 0.72, 0, 1);
+
+      --radius-lg: 22px;
+      --radius-md: 16px;
+      --radius-sm: 11px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    section[id] {
+      scroll-margin-top: 76px;
+    }
+
+    body {
+      background-color: var(--bg);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.52;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+      position: relative;
+    }
+
+    /* Subtle warm sunlit paper glow (organic, zero tech grid) */
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 0;
+      background-image:
+        radial-gradient(circle at 50% -10%, rgba(218, 175, 105, 0.16), transparent 60%);
+    }
+
+    .shell {
+      position: relative;
+      z-index: 1;
+      max-width: 600px;
+      margin: 0 auto;
+      padding: 14px 16px 108px;
+    }
+
+    /* Floating Glass Top Navigation */
+    .glass-nav {
+      position: sticky;
+      top: 12px;
+      z-index: 40;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      background: rgba(255, 255, 255, 0.84);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 7px 10px 7px 8px;
+      margin-bottom: 26px;
+      box-shadow: 0 8px 24px -6px rgba(28, 22, 18, 0.08);
+    }
+
+    .nav-left {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      min-width: 0;
+    }
+
+    .nav-avatar-wrap {
+      position: relative;
+      width: 38px;
+      height: 38px;
+      flex-shrink: 0;
+    }
+
+    .nav-avatar {
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 1.5px solid var(--gold);
+      display: block;
+    }
+
+    .live-dot {
+      position: absolute;
+      right: 0;
+      bottom: 0;
+      width: 11px;
+      height: 11px;
+      border-radius: 50%;
+      background: #22C55E;
+      border: 2px solid #FFFFFF;
+    }
+
+    .live-dot::after {
+      content: "";
+      position: absolute;
+      inset: -4px;
+      border-radius: 50%;
+      border: 1.5px solid #22C55E;
+      opacity: 0;
+      animation: ringPulse 2.4s var(--ease-out) infinite;
+    }
+
+    @keyframes ringPulse {
+      0% { transform: scale(0.75); opacity: 0.8; }
+      100% { transform: scale(1.65); opacity: 0; }
+    }
+
+    .nav-meta {
+      min-width: 0;
+    }
+
+    .nav-name {
+      font-size: 13.5px;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      display: flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .nav-sub {
+      font-size: 11.5px;
+      color: var(--wpp);
+      font-weight: 600;
+    }
+
+    .nav-pill-btn {
+      background: var(--ink);
+      color: #FFFFFF;
+      text-decoration: none;
+      font-size: 12.5px;
+      font-weight: 600;
+      padding: 8px 14px;
+      border-radius: 999px;
+      flex-shrink: 0;
+      transition: transform 140ms var(--ease-out), background-color 160ms ease;
+    }
+
+    .nav-pill-btn:active {
+      transform: scale(0.96);
+    }
+
+    /* Entrance Stagger Choreography */
+    .enter {
+      opacity: 0;
+      transform: translateY(14px);
+      animation: enterUp 540ms var(--ease-out) forwards;
+    }
+    .d-1 { animation-delay: 45ms; }
+    .d-2 { animation-delay: 95ms; }
+    .d-3 { animation-delay: 150ms; }
+    .d-4 { animation-delay: 210ms; }
+
+    @keyframes enterUp {
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    /* Scroll Reveal */
+    .reveal {
+      opacity: 0;
+      transform: translateY(18px);
+      transition: opacity 520ms var(--ease-out), transform 520ms var(--ease-out);
+    }
+    .reveal.in-view {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Hero Typography */
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      background: var(--gold-soft);
+      border: 1px solid var(--gold-border);
+      color: #7A551C;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+      padding: 5px 12px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+
+    .hero-title {
+      font-family: Georgia, "Iowan Old Style", "Times New Roman", serif;
+      font-size: clamp(27px, 6.6vw, 35px);
+      line-height: 1.17;
+      letter-spacing: -0.02em;
+      color: var(--ink);
+      margin-bottom: 13px;
+    }
+
+    .hero-title em {
+      font-style: italic;
+      color: var(--crimson);
+      position: relative;
+      white-space: nowrap;
+    }
+
+    .hero-lead {
+      font-size: 16px;
+      color: var(--ink-secondary);
+      margin-bottom: 22px;
+      max-width: 52ch;
+    }
+
+    /* Interactive Palm Scanner Card (Lovable / Cloudflare interactive diagram style) */
+    .scanner-card {
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 14px;
+      margin-bottom: 26px;
+      box-shadow: 0 18px 40px -16px rgba(28, 22, 18, 0.12);
+    }
+
+    /* Sliding Pill Segmented Control */
+    .seg-bar {
+      position: relative;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 13px;
+      padding: 4px;
+      margin-bottom: 12px;
+    }
+
+    .seg-indicator {
+      position: absolute;
+      top: 4px;
+      bottom: 4px;
+      left: 4px;
+      width: calc((100% - 8px) / 3);
+      background: var(--bg-elevated);
+      border-radius: 9px;
+      box-shadow: 0 2px 8px rgba(28, 22, 18, 0.09);
+      transform: translateX(200%);
+      transition: transform 260ms var(--ease-drawer);
+      pointer-events: none;
+    }
+
+    .seg-btn {
+      position: relative;
+      z-index: 1;
+      background: none;
+      border: none;
+      padding: 8px 4px;
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--ink-secondary);
+      cursor: pointer;
+      transition: color 180ms ease;
+    }
+
+    .seg-btn.active {
+      color: var(--ink);
+    }
+
+    .palm-stage {
+      position: relative;
+      border-radius: 15px;
+      overflow: hidden;
+      aspect-ratio: 16 / 11;
+      background: #231912;
+    }
+
+    .palm-stage img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transform: scale(1.01);
+      transition: transform 600ms var(--ease-out);
+    }
+
+    .palm-svg {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+    }
+
+    .trace-line {
+      fill: none;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      stroke-dasharray: 260;
+      stroke-dashoffset: 0;
+      transition: stroke-dashoffset 480ms var(--ease-in-out), opacity 220ms ease;
+    }
+
+    .trace-hidden {
+      stroke-dashoffset: 260;
+      opacity: 0;
+    }
+
+    .stage-badge {
+      position: absolute;
+      left: 12px;
+      bottom: 12px;
+      right: 12px;
+      background: rgba(24, 18, 14, 0.82);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      color: #FAF6F0;
+      padding: 10px 13px;
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      font-size: 13px;
+    }
+
+    .stage-tag {
+      font-size: 11px;
+      font-weight: 700;
+      padding: 3px 8px;
+      border-radius: 6px;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      flex-shrink: 0;
+    }
+
+    .tag-red { background: rgba(229, 57, 53, 0.25); color: #FCA5A5; border: 1px solid rgba(248, 113, 113, 0.35); }
+    .tag-amber { background: rgba(245, 158, 11, 0.24); color: #FDE68A; border: 1px solid rgba(251, 191, 36, 0.35); }
+    .tag-green { background: rgba(34, 197, 94, 0.22); color: #86EFAC; border: 1px solid rgba(74, 222, 128, 0.35); }
+
+    /* PERSONA & AVATAR PRESENTATION SECTION */
+    .persona-card {
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      margin-bottom: 26px;
+      box-shadow: 0 14px 34px -14px rgba(28, 22, 18, 0.09);
+    }
+
+    .persona-top {
+      display: grid;
+      grid-template-columns: 165px 1fr;
+      gap: 0;
+    }
+
+    @media (max-width: 480px) {
+      .persona-top {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .persona-photo-wrap {
+      position: relative;
+      min-height: 215px;
+      background: #E8DFD1;
+      overflow: hidden;
+    }
+
+    .persona-photo-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 20%;
+      display: block;
+      transition: transform 500ms var(--ease-out);
+    }
+
+    .persona-loc-pill {
+      position: absolute;
+      left: 10px;
+      bottom: 10px;
+      background: rgba(24, 18, 14, 0.76);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      color: #FFF;
+      font-size: 11px;
+      font-weight: 600;
+      padding: 4px 9px;
+      border-radius: 999px;
+    }
+
+    .persona-bio {
+      padding: 18px 18px 14px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .persona-kicker {
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--gold);
+      margin-bottom: 4px;
+    }
+
+    .persona-name {
+      font-family: Georgia, serif;
+      font-size: 21px;
+      font-weight: 700;
+      color: var(--ink);
+      margin-bottom: 8px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .persona-quote {
+      font-size: 14px;
+      color: var(--ink-secondary);
+      line-height: 1.5;
+      margin-bottom: 12px;
+    }
+
+    .sig-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding-top: 8px;
+      border-top: 1px dashed var(--border);
+    }
+
+    .sig-svg {
+      width: 132px;
+      height: 32px;
+    }
+
+    .sig-path {
+      fill: none;
+      stroke: #2A3B68;
+      stroke-width: 2.1;
+      stroke-linecap: round;
+      stroke-dasharray: 420;
+      stroke-dashoffset: 420;
+      transition: stroke-dashoffset 1100ms var(--ease-out);
+    }
+
+    .persona-card.in-view .sig-path {
+      stroke-dashoffset: 0;
+    }
+
+    .bento-metrics {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      border-top: 1px solid var(--border);
+      background: #FCF9F4;
+    }
+
+    .metric-cell {
+      padding: 11px 10px;
+      text-align: center;
+      border-right: 1px solid var(--border);
+    }
+    .metric-cell:last-child { border-right: none; }
+
+    .metric-val {
+      font-size: 15px;
+      font-weight: 800;
+      color: var(--ink);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .metric-lbl {
+      font-size: 11px;
+      color: var(--ink-tertiary);
+      margin-top: 1px;
+    }
+
+    /* Interactive 2-Step Diagnostic Funnel Card */
+    .diag-card {
+      background: var(--bg-elevated);
+      border: 1.5px solid var(--gold-border);
+      border-radius: var(--radius-lg);
+      padding: 20px 18px;
+      margin-bottom: 30px;
+      box-shadow: 0 20px 42px -16px rgba(154, 111, 43, 0.18);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .progress-track {
+      height: 4px;
+      background: var(--bg-subtle);
+      border-radius: 99px;
+      overflow: hidden;
+      margin-bottom: 16px;
+    }
+
+    .progress-fill {
+      height: 100%;
+      width: 100%;
+      background: linear-gradient(90deg, var(--gold), var(--wpp));
+      transform-origin: left center;
+      transform: scaleX(0.35);
+      transition: transform 320ms var(--ease-drawer);
+    }
+
+    .step-pane {
+      transition: opacity 220ms var(--ease-out), transform 220ms var(--ease-out);
+    }
+
+    .step-pane.leaving {
+      opacity: 0;
+      transform: translateX(-14px);
+      pointer-events: none;
+    }
+
+    .step-pane.entering {
+      opacity: 0;
+      transform: translateX(14px);
+    }
+
+    .step-pane.hidden {
+      display: none;
+    }
+
+    .diag-kicker {
+      font-size: 11.5px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--gold);
+      margin-bottom: 5px;
+    }
+
+    .diag-q {
+      font-family: Georgia, serif;
+      font-size: 20px;
+      font-weight: 700;
+      line-height: 1.28;
+      margin-bottom: 15px;
+      color: var(--ink);
+    }
+
+    .choice-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+    }
+
+    .choice-btn {
+      width: 100%;
+      text-align: left;
+      background: #FCF9F4;
+      border: 1px solid var(--border-strong);
+      border-radius: 14px;
+      padding: 13px 15px;
+      font-size: 14.8px;
+      font-weight: 600;
+      color: var(--ink);
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      transition: transform 130ms var(--ease-out), border-color 160ms ease, background-color 160ms ease;
+    }
+
+    .choice-btn:active {
+      transform: scale(0.982);
+    }
+
+    .choice-chevron {
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--gold);
+      font-weight: 700;
+      flex-shrink: 0;
+      transition: transform 180ms var(--ease-out);
+    }
+
+    /* Availability Strip & Personal Folio Ticket */
+    .slots-strip {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--gold-soft);
+      border: 1px solid var(--gold-border);
+      border-radius: 11px;
+      padding: 8px 11px;
+      margin-bottom: 13px;
+      font-size: 12.3px;
+      line-height: 1.35;
+      color: var(--ink-secondary);
+    }
+
+    .slots-strip em {
+      font-style: normal;
+      font-weight: 700;
+      color: var(--crimson);
+    }
+
+    .slots-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #1B9A50;
+      flex-shrink: 0;
+      box-shadow: 0 0 0 3px rgba(27, 154, 80, 0.18);
+      animation: pulseSoft 2s ease-in-out infinite;
+    }
+
+    @keyframes pulseSoft {
+      0%, 100% { transform: scale(1); opacity: 1; }
+      50% { transform: scale(1.2); opacity: 0.7; }
+    }
+
+    .folio-loading {
+      padding: 24px 8px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 11px;
+      color: var(--ink-secondary);
+      font-size: 14px;
+      font-weight: 600;
+    }
+
+    .folio-spinner {
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      border: 3px solid var(--gold-soft);
+      border-top-color: var(--gold);
+      animation: spin360 720ms linear infinite;
+    }
+
+    @keyframes spin360 {
+      to { transform: rotate(360deg); }
+    }
+
+    .folio-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: #E7F7EE;
+      border: 1px solid rgba(27, 154, 80, 0.28);
+      color: #0E6B37;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 9px;
+    }
+
+    .folio-box {
+      background: #FCF9F4;
+      border: 1px solid var(--border-strong);
+      border-radius: 14px;
+      padding: 12px 13px;
+      margin: 12px 0 14px;
+      text-align: left;
+    }
+
+    .folio-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      font-size: 13px;
+      color: var(--ink-secondary);
+      margin-bottom: 4px;
+    }
+
+    .folio-row strong {
+      color: var(--ink);
+      font-size: 14px;
+    }
+
+    .folio-summary {
+      font-size: 12px;
+      color: var(--ink-tertiary);
+      margin-bottom: 10px;
+      line-height: 1.38;
+    }
+
+    .folio-input {
+      width: 100%;
+      background: #FFFFFF;
+      border: 1.5px solid var(--border-strong);
+      border-radius: 10px;
+      padding: 10px 12px;
+      font-size: 14.5px;
+      color: var(--ink);
+      outline: none;
+      transition: border-color 160ms ease, box-shadow 160ms ease;
+    }
+
+    .folio-input:focus {
+      border-color: var(--wpp);
+      box-shadow: 0 0 0 3px rgba(27, 154, 80, 0.14);
+    }
+
+    /* Doña Elena Greeting Audio Slot (Plug-and-Play Real MP3 + Native Fallback) */
+    .elena-audio-bar {
+      border-top: 1px solid var(--border);
+      background: #F6F0E4;
+      padding: 12px 16px;
+    }
+
+    .elena-audio-row {
+      display: flex;
+      align-items: center;
+      gap: 11px;
+    }
+
+    .elena-play-btn {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      border: none;
+      background: var(--wpp);
+      color: #FFFFFF;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      flex-shrink: 0;
+      box-shadow: 0 4px 12px rgba(27, 154, 80, 0.30);
+      transition: transform 130ms var(--ease-out), background-color 150ms ease;
+    }
+
+    .elena-play-btn:active {
+      transform: scale(0.94);
+    }
+
+    .elena-audio-meta {
+      flex: 1;
+      min-width: 0;
+    }
+
+    .elena-audio-title {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--ink);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 5px;
+    }
+
+    .elena-audio-time {
+      font-size: 11.5px;
+      font-weight: 700;
+      color: var(--wpp);
+      font-variant-numeric: tabular-nums;
+      flex-shrink: 0;
+    }
+
+    .elena-wave {
+      display: flex;
+      align-items: center;
+      gap: 3px;
+      height: 18px;
+    }
+
+    .elena-wave span {
+      display: block;
+      width: 3px;
+      border-radius: 99px;
+      background: rgba(28, 22, 18, 0.24);
+      transition: background-color 180ms ease;
+    }
+
+    .elena-audio-bar.playing .elena-wave span {
+      background: var(--wpp);
+      animation: waveBounce 620ms ease-in-out infinite alternate;
+    }
+
+    .elena-audio-transcript {
+      display: none;
+      margin-top: 10px;
+      padding: 9px 11px;
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      font-size: 12.8px;
+      line-height: 1.45;
+      color: var(--ink-secondary);
+    }
+
+    .elena-audio-transcript.open {
+      display: block;
+    }
+
+    /* 3-Step Visual Palm Photo Guide + Anti-Scam Trust Strip */
+    .photo-tips-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+      margin: 12px 0 14px;
+      text-align: center;
+    }
+
+    .photo-tip-card {
+      background: #FCF9F4;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 9px 7px;
+    }
+
+    .photo-tip-ico {
+      font-size: 18px;
+      line-height: 1;
+      margin-bottom: 4px;
+    }
+
+    .photo-tip-ttl {
+      font-size: 11.8px;
+      font-weight: 700;
+      color: var(--ink);
+      line-height: 1.2;
+    }
+
+    .photo-tip-sub {
+      font-size: 10.6px;
+      color: var(--ink-tertiary);
+      margin-top: 2px;
+      line-height: 1.25;
+    }
+
+    .trust-shield-bar {
+      display: inline-flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 6px 10px;
+      margin-top: 11px;
+      padding: 8px 11px;
+      background: #F4FAF6;
+      border: 1px solid rgba(27, 154, 80, 0.22);
+      border-radius: 11px;
+      font-size: 11.8px;
+      font-weight: 600;
+      color: #165B33;
+      line-height: 1.35;
+    }
+
+    .diag-card.pulse-focus {
+      animation: cardFlash 1.1s var(--ease-out);
+    }
+
+    @keyframes cardFlash {
+      0% { box-shadow: 0 0 0 0 rgba(27, 154, 80, 0.45), 0 20px 42px -16px rgba(154, 111, 43, 0.18); }
+      45% { box-shadow: 0 0 0 6px rgba(27, 154, 80, 0.22), 0 20px 42px -16px rgba(154, 111, 43, 0.24); }
+      100% { box-shadow: 0 20px 42px -16px rgba(154, 111, 43, 0.18); }
+    }
+
+    .wpp-big-btn {
+      position: relative;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      width: 100%;
+      background: var(--wpp);
+      color: #FFFFFF;
+      text-decoration: none;
+      font-size: 16.5px;
+      font-weight: 700;
+      padding: 16px 20px;
+      border-radius: 15px;
+      box-shadow: 0 12px 26px -6px rgba(27, 154, 80, 0.42);
+      transition: transform 140ms var(--ease-out), background-color 160ms ease;
+    }
+
+    .wpp-big-btn:active {
+      transform: scale(0.98);
+    }
+
+    .wpp-big-btn::after {
+      content: "";
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      width: 60px;
+      background: linear-gradient(90deg, transparent, rgba(255,255,255,0.28), transparent);
+      transform: translateX(-260px) skewX(-18deg);
+      animation: sheenSweep 3.8s var(--ease-out) infinite;
+    }
+
+    @keyframes sheenSweep {
+      0%, 55% { transform: translateX(-280px) skewX(-18deg); }
+      100% { transform: translateX(340px) skewX(-18deg); }
+    }
+
+    /* NATIVE REAL WHATSAPP UI TESTIMONIALS */
+    .section-head {
+      margin-bottom: 14px;
+    }
+
+    .section-head h2 {
+      font-family: Georgia, serif;
+      font-size: 23px;
+      letter-spacing: -0.015em;
+      margin-bottom: 4px;
+    }
+
+    .section-head p {
+      font-size: 14px;
+      color: var(--ink-secondary);
+    }
+
+    /* City Switcher Tabs for WhatsApp Phone */
+    .chat-tabs {
+      position: relative;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      background: #E8E1D5;
+      padding: 4px;
+      border-radius: 13px;
+      margin-bottom: 14px;
+    }
+
+    .chat-tab-pill {
+      position: absolute;
+      top: 4px;
+      bottom: 4px;
+      left: 4px;
+      width: calc((100% - 8px) / 3);
+      background: #FFFFFF;
+      border-radius: 9px;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+      transform: translateX(0%);
+      transition: transform 260ms var(--ease-drawer);
+    }
+
+    .chat-tab-btn {
+      position: relative;
+      z-index: 1;
+      border: none;
+      background: none;
+      padding: 8px 4px;
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--ink-secondary);
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+    }
+
+    .chat-tab-btn.active {
+      color: #075E54;
+    }
+
+    .tab-mini-av {
+      width: 18px;
+      height: 18px;
+      border-radius: 50%;
+      object-fit: cover;
+      object-position: 50% 24%;
+    }
+
+    /* Authentic WhatsApp Phone Frame */
+    .wpp-phone {
+      border-radius: 22px;
+      overflow: hidden;
+      border: 1px solid rgba(11, 20, 26, 0.14);
+      box-shadow: 0 22px 48px -18px rgba(11, 20, 26, 0.22);
+      background: var(--wpp-canvas);
+      margin-bottom: 28px;
+    }
+
+    .wpp-topbar {
+      background: var(--wpp-header);
+      color: #FFFFFF;
+      padding: 10px 13px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .wpp-top-left {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+    }
+
+    .wpp-client-av {
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      object-fit: cover;
+      object-position: 50% 24%;
+      background: #D1D7DB;
+      cursor: zoom-in;
+    }
+
+    .wpp-contact-name {
+      font-size: 15px;
+      font-weight: 600;
+      line-height: 1.2;
+    }
+
+    .wpp-contact-state {
+      font-size: 12px;
+      color: rgba(255, 255, 255, 0.84);
+    }
+
+    .wpp-top-icons {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      opacity: 0.92;
+    }
+
+    /* Subtle WhatsApp Doodle Wallpaper Pattern */
+    .wpp-body {
+      position: relative;
+      padding: 14px 12px 16px;
+      background-color: #EFEAE2;
+      background-image: url("data:image/svg+xml,%3Csvg width='80' height='80' viewBox='0 0 80 80' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23cbbba8' stroke-width='1' stroke-opacity='0.24'%3E%3Ccircle cx='16' cy='16' r='5'/%3E%3Cpath d='M54 12l6 6-6 6-6-6z'/%3E%3Cpath d='M14 56c4-3 9-3 13 0'/%3E%3Ccircle cx='60' cy='58' r='4'/%3E%3Cpath d='M36 34h8v8h-8z'/%3E%3C/g%3E%3C/svg%3E");
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      min-height: 410px;
+    }
+
+    .wpp-encrypt {
+      align-self: center;
+      background: #FFEECD;
+      color: #54656F;
+      font-size: 11px;
+      text-align: center;
+      padding: 5px 11px;
+      border-radius: 8px;
+      max-width: 92%;
+      margin-bottom: 4px;
+      box-shadow: 0 1px 0.5px rgba(11, 20, 26, 0.08);
+    }
+
+    .wpp-date-chip {
+      align-self: center;
+      background: rgba(255, 255, 255, 0.92);
+      color: #54656F;
+      font-size: 11.5px;
+      font-weight: 600;
+      padding: 4px 11px;
+      border-radius: 8px;
+      margin: 4px 0;
+      box-shadow: 0 1px 0.5px rgba(11, 20, 26, 0.1);
+    }
+
+    .wpp-msg {
+      position: relative;
+      max-width: 84%;
+      padding: 7px 10px 6px;
+      border-radius: 9px;
+      font-size: 14px;
+      line-height: 1.38;
+      color: #111B21;
+      box-shadow: 0 1px 0.5px rgba(11, 20, 26, 0.13);
+      opacity: 0;
+      transform: translateY(8px) scale(0.985);
+      animation: bubbleIn 300ms var(--ease-out) forwards;
+    }
+
+    @keyframes bubbleIn {
+      to { opacity: 1; transform: translateY(0) scale(1); }
+    }
+
+    .wpp-in {
+      align-self: flex-start;
+      background: #FFFFFF;
+      border-top-left-radius: 2px;
+      margin-left: 6px;
+    }
+
+    .wpp-in::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: -7px;
+      width: 0;
+      height: 0;
+      border-top: 0px solid transparent;
+      border-right: 8px solid #FFFFFF;
+      border-bottom: 10px solid transparent;
+    }
+
+    .wpp-out {
+      align-self: flex-end;
+      background: var(--wpp-out);
+      border-top-right-radius: 2px;
+      margin-right: 6px;
+    }
+
+    .wpp-out::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      right: -7px;
+      width: 0;
+      height: 0;
+      border-top: 0px solid transparent;
+      border-left: 8px solid var(--wpp-out);
+      border-bottom: 10px solid transparent;
+    }
+
+    /* Quoted message bar inside WhatsApp bubble */
+    .wpp-quote {
+      background: rgba(0, 0, 0, 0.045);
+      border-left: 3.5px solid #06CF9C;
+      border-radius: 5px;
+      padding: 5px 8px;
+      margin-bottom: 5px;
+      font-size: 12px;
+      color: #54656F;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .wpp-quote-name {
+      font-weight: 700;
+      color: #06CF9C;
+      font-size: 11.5px;
+      display: block;
+    }
+
+    .wpp-quote-thumb {
+      width: 38px;
+      height: 38px;
+      border-radius: 4px;
+      object-fit: cover;
+      flex-shrink: 0;
+      cursor: zoom-in;
+    }
+
+    .wpp-attached-photo {
+      width: 100%;
+      max-height: 195px;
+      object-fit: cover;
+      border-radius: 8px;
+      display: block;
+      margin-bottom: 6px;
+      cursor: zoom-in;
+      border: 1px solid rgba(11, 20, 26, 0.08);
+      background: #E8E1D5;
+    }
+
+    /* WhatsApp Voice Note UI inside Outgoing Bubble */
+    .wpp-voice-wrap {
+      min-width: 235px;
+    }
+
+    .wpp-voice {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      padding: 3px 2px;
+    }
+
+    .wpp-trans-toggle {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      margin-top: 4px;
+      background: rgba(255, 255, 255, 0.65);
+      border: 1px solid rgba(0, 128, 105, 0.22);
+      color: #006B58;
+      font-size: 11px;
+      font-weight: 700;
+      padding: 3px 9px;
+      border-radius: 999px;
+      cursor: pointer;
+    }
+
+    .wpp-transcript {
+      display: none;
+      margin-top: 7px;
+      padding: 7px 9px;
+      background: rgba(255, 255, 255, 0.72);
+      border-left: 3px solid #00A884;
+      border-radius: 6px;
+      font-size: 12.4px;
+      line-height: 1.42;
+      color: #1F2C34;
+    }
+
+    .wpp-transcript.open {
+      display: block;
+      animation: bubbleIn 220ms var(--ease-out) forwards;
+    }
+
+    .wpp-transcript-head {
+      font-size: 10.5px;
+      font-weight: 700;
+      color: #008069;
+      margin-bottom: 2px;
+    }
+
+    .wpp-play-btn {
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      border: none;
+      background: none;
+      color: #54656F;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .wpp-bars {
+      display: flex;
+      align-items: center;
+      gap: 2.5px;
+      height: 22px;
+      flex: 1;
+    }
+
+    .wpp-bars span {
+      display: block;
+      width: 2.5px;
+      border-radius: 2px;
+      background: #8696A0;
+      transition: background-color 140ms ease, transform 180ms ease;
+    }
+
+    .wpp-bars.playing span {
+      background: #00A884;
+      animation: waveBounce 620ms ease-in-out infinite alternate;
+    }
+
+    @keyframes waveBounce {
+      from { transform: scaleY(0.55); }
+      to { transform: scaleY(1.28); }
+    }
+
+    .wpp-voice-av {
+      position: relative;
+      width: 36px;
+      height: 36px;
+      flex-shrink: 0;
+    }
+
+    .wpp-voice-av img {
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      object-fit: cover;
+    }
+
+    .wpp-mic-badge {
+      position: absolute;
+      left: -3px;
+      bottom: -1px;
+      color: #53BDEB;
+      font-size: 11px;
+    }
+
+    .wpp-meta {
+      display: inline-flex;
+      align-items: center;
+      gap: 3px;
+      float: right;
+      margin: 4px 0 -2px 8px;
+      font-size: 11px;
+      color: #667781;
+    }
+
+    .wpp-bottom-bar {
+      background: #F0F2F5;
+      padding: 8px 10px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .wpp-fake-input {
+      flex: 1;
+      background: #FFFFFF;
+      border-radius: 20px;
+      padding: 8px 14px;
+      font-size: 13px;
+      color: #8696A0;
+    }
+
+    .wpp-mic-circle {
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      background: #00A884;
+      color: #FFFFFF;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    /* How It Works Cards */
+    .how-list {
+      display: grid;
+      gap: 10px;
+      margin-bottom: 30px;
+    }
+
+    .how-item {
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 14px 16px;
+      display: flex;
+      align-items: flex-start;
+      gap: 13px;
+      transition: transform 180ms var(--ease-out), border-color 180ms ease;
+    }
+
+    .how-num {
+      width: 28px;
+      height: 28px;
+      border-radius: 9px;
+      background: var(--gold-soft);
+      border: 1px solid var(--gold-border);
+      color: var(--gold);
+      font-weight: 800;
+      font-size: 13px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    footer {
+      text-align: center;
+      font-size: 12px;
+      color: var(--ink-tertiary);
+      border-top: 1px solid var(--border);
+      padding-top: 22px;
+    }
+
+    /* Pointer Hover Gating (Strict animate/SKILL.md rule) */
+    @media (hover: hover) and (pointer: fine) {
+      .nav-pill-btn:hover { background: #332922; transform: translateY(-1px); }
+      .persona-photo-wrap:hover img { transform: scale(1.03); }
+      .choice-btn:hover {
+        border-color: var(--gold);
+        background: var(--gold-soft);
+        transform: translateY(-1.5px);
+      }
+      .choice-btn:hover .choice-chevron { transform: translateX(2px); }
+      .wpp-big-btn:hover { background: var(--wpp-hover); transform: translateY(-1.5px); }
+      .how-item:hover { transform: translateY(-2px); border-color: var(--gold-border); }
+      .wall-filter-btn:hover { border-color: var(--wpp-header); color: #075E54; }
+      .wall-more-btn:hover { background: #EFE8DC; transform: translateY(-1px); }
+    }
+
+    /* +56 WHATSAPP TESTIMONIALS ARCHIVE WALL */
+    .wall-wrap {
+      margin-top: 8px;
+      margin-bottom: 34px;
+    }
+
+    .wall-header-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+
+    .wall-count-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: #E7F7EE;
+      border: 1px solid rgba(27, 154, 80, 0.24);
+      color: #0E6B37;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 4px 11px;
+      border-radius: 999px;
+    }
+
+    .wall-filters {
+      display: flex;
+      gap: 7px;
+      overflow-x: auto;
+      padding-bottom: 6px;
+      margin-bottom: 12px;
+      scrollbar-width: none;
+    }
+    .wall-filters::-webkit-scrollbar { display: none; }
+
+    .wall-filter-btn {
+      flex-shrink: 0;
+      background: var(--bg-elevated);
+      border: 1px solid var(--border-strong);
+      color: var(--ink-secondary);
+      font-size: 12.5px;
+      font-weight: 700;
+      padding: 7px 13px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: background-color 160ms ease, color 160ms ease, border-color 160ms ease, transform 120ms var(--ease-out);
+    }
+
+    .wall-filter-btn:active { transform: scale(0.96); }
+
+    .wall-filter-btn.active {
+      background: #008069;
+      border-color: #008069;
+      color: #FFFFFF;
+      box-shadow: 0 4px 12px rgba(0, 128, 105, 0.22);
+    }
+
+    .wall-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+    }
+
+    .wall-card {
+      background-color: #EFEAE2;
+      background-image: url("data:image/svg+xml,%3Csvg width='64' height='64' viewBox='0 0 64 64' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23cbbba8' stroke-width='1' stroke-opacity='0.2'%3E%3Ccircle cx='12' cy='12' r='4'/%3E%3Cpath d='M44 10l5 5-5 5-5-5z'/%3E%3Ccircle cx='48' cy='48' r='3'/%3E%3C/g%3E%3C/svg%3E");
+      border: 1px solid rgba(11, 20, 26, 0.11);
+      border-radius: 15px;
+      padding: 10px 11px 11px;
+      box-shadow: 0 4px 14px -6px rgba(11, 20, 26, 0.12);
+      animation: bubbleIn 260ms var(--ease-out) forwards;
+    }
+
+    .wall-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 7px;
+    }
+
+    .wall-user {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      min-width: 0;
+    }
+
+    .wall-av {
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      object-fit: cover;
+      object-position: 50% 24%;
+      flex-shrink: 0;
+      border: 1.5px solid rgba(255, 255, 255, 0.92);
+      box-shadow: 0 1px 4px rgba(11, 20, 26, 0.18);
+      background: #DDD5C8;
+      display: block;
+      cursor: zoom-in;
+    }
+
+    .wall-who {
+      font-size: 12.5px;
+      font-weight: 700;
+      color: #111B21;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .wall-city {
+      font-size: 11px;
+      color: #54656F;
+    }
+
+    .wall-night-tag {
+      font-size: 10.5px;
+      font-weight: 700;
+      color: #075E54;
+      background: #D9FDD3;
+      border: 1px solid rgba(7, 94, 84, 0.16);
+      padding: 2px 8px;
+      border-radius: 999px;
+      flex-shrink: 0;
+    }
+
+    .wall-bubble {
+      position: relative;
+      background: #FFFFFF;
+      border-radius: 9px;
+      border-top-left-radius: 2px;
+      margin-left: 5px;
+      padding: 8px 10px 7px;
+      font-size: 13.6px;
+      line-height: 1.4;
+      color: #111B21;
+      box-shadow: 0 1px 0.5px rgba(11, 20, 26, 0.13);
+    }
+
+    .wall-bubble::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: -6px;
+      width: 0;
+      height: 0;
+      border-right: 7px solid #FFFFFF;
+      border-bottom: 9px solid transparent;
+    }
+
+    .wall-reply {
+      margin-top: 6px;
+      margin-left: auto;
+      max-width: 88%;
+      background: #D9FDD3;
+      border-radius: 8px;
+      border-top-right-radius: 2px;
+      padding: 5px 9px;
+      font-size: 12.3px;
+      color: #111B21;
+      box-shadow: 0 1px 0.5px rgba(11, 20, 26, 0.1);
+    }
+
+    .wall-actions {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      margin-top: 13px;
+    }
+
+    .wall-more-btn {
+      width: 100%;
+      background: var(--bg-elevated);
+      border: 1.5px solid var(--border-strong);
+      color: var(--ink);
+      font-size: 13.8px;
+      font-weight: 700;
+      padding: 13px 16px;
+      border-radius: 14px;
+      cursor: pointer;
+      transition: background-color 160ms ease, transform 140ms var(--ease-out);
+    }
+
+    .wall-more-btn:active { transform: scale(0.985); }
+
+    /* FAQ Accordions */
+    .faq-list {
+      display: grid;
+      gap: 9px;
+      margin-bottom: 30px;
+    }
+
+    .faq-item {
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+    }
+
+    .faq-item summary {
+      list-style: none;
+      cursor: pointer;
+      padding: 14px 16px;
+      font-size: 14.5px;
+      font-weight: 700;
+      color: var(--ink);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .faq-item summary::-webkit-details-marker { display: none; }
+
+    .faq-chev {
+      font-size: 16px;
+      color: var(--gold);
+      transition: transform 180ms var(--ease-out);
+      flex-shrink: 0;
+    }
+
+    .faq-item[open] .faq-chev {
+      transform: rotate(90deg);
+    }
+
+    .faq-ans {
+      padding: 0 16px 14px;
+      font-size: 13.7px;
+      line-height: 1.5;
+      color: var(--ink-secondary);
+      border-top: 1px dashed var(--border);
+      padding-top: 10px;
+    }
+
+    /* Native WhatsApp Photo Lightbox */
+    .wpp-lightbox {
+      position: fixed;
+      inset: 0;
+      z-index: 90;
+      background: rgba(11, 20, 26, 0.92);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 18px;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 200ms var(--ease-out);
+    }
+
+    .wpp-lightbox.open {
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    .wpp-lb-card {
+      max-width: 440px;
+      width: 100%;
+      transform: scale(0.95);
+      transition: transform 200ms var(--ease-out);
+    }
+
+    .wpp-lightbox.open .wpp-lb-card {
+      transform: scale(1);
+    }
+
+    .wpp-lb-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      color: #FFFFFF;
+      margin-bottom: 10px;
+    }
+
+    .wpp-lb-close {
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      border: 1px solid rgba(255,255,255,0.22);
+      background: rgba(255,255,255,0.12);
+      color: #FFFFFF;
+      font-size: 17px;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .wpp-lb-img {
+      width: 100%;
+      max-height: 72vh;
+      object-fit: contain;
+      border-radius: 14px;
+      background: #111B21;
+      display: block;
+    }
+
+    /* Smart Mobile Sticky Bottom CTA Bar */
+    .sticky-cta-bar {
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      z-index: 45;
+      background: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-top: 1px solid var(--border);
+      padding: 10px 14px calc(10px + env(safe-area-inset-bottom, 0px));
+      transform: translateY(120%);
+      transition: transform 260ms var(--ease-drawer);
+      box-shadow: 0 -10px 30px -12px rgba(28, 22, 18, 0.14);
+    }
+
+    .sticky-cta-bar.visible {
+      transform: translateY(0);
+    }
+
+    .sticky-cta-inner {
+      max-width: 568px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .sticky-cta-meta {
+      min-width: 0;
+    }
+
+    .sticky-cta-title {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--ink);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .sticky-cta-sub {
+      font-size: 11px;
+      color: var(--wpp);
+      font-weight: 600;
+    }
+
+    .sticky-cta-btn {
+      background: var(--wpp);
+      color: #FFFFFF;
+      text-decoration: none;
+      font-size: 13.5px;
+      font-weight: 700;
+      padding: 10px 15px;
+      border-radius: 999px;
+      white-space: nowrap;
+      flex-shrink: 0;
+      box-shadow: 0 6px 16px -4px rgba(27, 154, 80, 0.4);
+      transition: transform 140ms var(--ease-out), background-color 160ms ease;
+    }
+
+    .sticky-cta-btn:active {
+      transform: scale(0.96);
+    }
+
+    /* Reduced Motion Accessibility */
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 120ms !important;
+      }
+      .enter, .reveal {
+        transform: none !important;
+        opacity: 1 !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="shell">
+    <!-- Sticky Frosted Glass Presence Bar -->
+    <nav class="glass-nav enter">
+      <div class="nav-left">
+        <div class="nav-avatar-wrap">
+          <img src="assets/dona-elena-retrato.jpg" alt="Doña Elena Morales" class="nav-avatar" />
+          <span class="live-dot"></span>
+        </div>
+        <div class="nav-meta">
+          <div class="nav-name">
+            <span>Doña Elena Morales</span>
+          </div>
+          <div class="nav-sub">En línea en WhatsApp · Puebla, MX</div>
+        </div>
+      </div>
+      <a href="#diagnostico" class="nav-pill-btn">Revisión Gratis</a>
+    </nav>
+
+    <!-- Hero Headline -->
+    <header class="enter d-1">
+      <div class="eyebrow">
+        <span>✦</span>
+        <span>Lectura Tradicional de Líneas · 100% Fe y Luz</span>
+      </div>
+      <h1 class="hero-title">
+        ¿Trabajas de sol a sol, pero sientes que el dinero entra y <em>se te va como agua</em>?
+      </h1>
+      <p class="hero-lead">
+        Abre tu mano derecha un segundo. Cuando aparece un pequeño cruce en el centro de tu palma, no es mala suerte: es la huella de un nudo cerrando tu camino.
+      </p>
+    </header>
+
+    <!-- Interactive SVG Palm Line Explorer -->
+    <section class="scanner-card enter d-2" aria-label="Explorador interactivo de líneas de la palma">
+      <div class="seg-bar" role="tablist">
+        <div class="seg-indicator" id="palmSegPill"></div>
+        <button class="seg-btn" onclick="selectPalmType(0)" id="pTab0">Tipo A · Libre</button>
+        <button class="seg-btn" onclick="selectPalmType(1)" id="pTab1">Tipo B · Fuga</button>
+        <button class="seg-btn active" onclick="selectPalmType(2)" id="pTab2">Tipo C · Cruce "X"</button>
+      </div>
+
+      <div class="palm-stage">
+        <img src="assets/palma-mesa-real.jpg" alt="Mesa de madera de Doña Elena con palma abierta" />
+        <!-- Precision SVG Vector Overlay animating stroke-dashoffset -->
+        <svg class="palm-svg" viewBox="0 0 400 275" preserveAspectRatio="xMidYMid slice">
+          <!-- Type A: Smooth continuous golden line -->
+          <path id="svgTypeA" class="trace-line trace-hidden" d="M 146 186 Q 186 142 242 110" stroke="#FACC15" stroke-width="4" />
+
+          <!-- Type B: Broken line with gap circle -->
+          <g id="svgTypeB" style="opacity:0;transition:opacity 220ms ease;">
+            <path class="trace-line" d="M 145 186 Q 166 164 181 151" stroke="#F59E0B" stroke-width="4" />
+            <path class="trace-line" d="M 207 131 Q 225 119 244 109" stroke="#F59E0B" stroke-width="4" />
+            <circle cx="194" cy="141" r="18" fill="none" stroke="#EF4444" stroke-width="3.2" stroke-dasharray="6 4" />
+          </g>
+
+          <!-- Type C: Base photo already shows the hand-drawn red circle & X cleanly; add subtle outer sonar pulse -->
+          <g id="svgTypeC" style="opacity:1;transition:opacity 220ms ease;">
+            <circle cx="192" cy="176" r="27" fill="none" stroke="rgba(239,68,68,0.45)" stroke-width="2" stroke-dasharray="4 4" />
+          </g>
+        </svg>
+
+        <div class="stage-badge">
+          <span id="stageDesc"><strong>Cruce en "X" central:</strong> bloqueo por envidia cercana y pesadez en espalda.</span>
+          <span id="stageTag" class="stage-tag tag-red">Alerta</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- AVATAR / PERSONAL PRESENTATION SECTION ("Quién te atiende") -->
+    <section class="persona-card enter d-3 reveal" id="presentacion">
+      <div class="persona-top">
+        <div class="persona-photo-wrap">
+          <img src="assets/dona-elena-retrato.jpg" alt="Retrato de Doña Elena Morales en su comedor en Puebla" />
+          <span class="persona-loc-pill">📍 Cholula, Puebla · 58 años</span>
+        </div>
+        <div class="persona-bio">
+          <div>
+            <div class="persona-kicker">Quién te revisa personalmente · 58 años de edad</div>
+            <h2 class="persona-name">Soy Doña Elena Morales</h2>
+            <p class="persona-quote">
+              "Tengo 58 años y desde los 24 aprendí de mi abuela a leer las líneas del esfuerzo en manos trabajadoras. Con <strong>fe en Dios, la Virgen y los Salmos (Salmo 91 y Salmo 23) — cero brujería, cero trabajos oscuros</strong>: reviso tu palma frente a mi veladora blanca de vaso y te guío con agua limpia y oración desde tu propia casa."
+            </p>
+          </div>
+          <div class="sig-row">
+            <span style="font-size:12px;color:var(--ink-tertiary);font-weight:600;">Fe católica limpia y confidencial</span>
+            <svg class="sig-svg" viewBox="0 0 190 44" aria-hidden="true">
+              <path class="sig-path" d="M10 30 C18 10, 34 10, 26 24 C20 34, 34 35, 44 20 L48 12 L45 32 M53 25 C58 18, 65 19, 61 27 C58 32, 68 31, 73 22 M78 21 L76 31 M79 24 C84 18, 90 20, 89 31 M108 32 L114 13 L122 26 L131 12 L132 32 M141 25 C146 18, 154 20, 150 29 C146 34, 159 31, 166 21 C172 14, 179 26, 184 23" />
+            </svg>
+          </div>
+        </div>
+      </div>
+      <!-- Plug-and-Play Greeting Voice Note Slot (plays assets/saludo-dona-elena.mp3 when present) -->
+      <div class="elena-audio-bar" id="elenaAudioBar">
+        <audio id="elenaIntroAudio" src="assets/saludo-dona-elena.mp3" preload="none"></audio>
+        <div class="elena-audio-row">
+          <button type="button" class="elena-play-btn" id="elenaPlayBtn" onclick="toggleElenaGreeting()" aria-label="Escuchar saludo personal de Doña Elena">
+            <svg id="elenaPlayIcon" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+          </button>
+          <div class="elena-audio-meta">
+            <div class="elena-audio-title">
+              <span>🎙️ Saludo personal de Doña Elena (Cholula)</span>
+              <span class="elena-audio-time" id="elenaAudioTime">0:14</span>
+            </div>
+            <div class="elena-wave" aria-hidden="true">
+              <span style="height:6px;animation-delay:0ms"></span><span style="height:12px;animation-delay:60ms"></span>
+              <span style="height:16px;animation-delay:120ms"></span><span style="height:9px;animation-delay:180ms"></span>
+              <span style="height:15px;animation-delay:240ms"></span><span style="height:18px;animation-delay:300ms"></span>
+              <span style="height:11px;animation-delay:360ms"></span><span style="height:7px;animation-delay:420ms"></span>
+              <span style="height:14px;animation-delay:480ms"></span><span style="height:17px;animation-delay:540ms"></span>
+              <span style="height:10px;animation-delay:100ms"></span><span style="height:13px;animation-delay:220ms"></span>
+              <span style="height:16px;animation-delay:340ms"></span><span style="height:8px;animation-delay:460ms"></span>
+              <span style="height:12px;animation-delay:140ms"></span><span style="height:15px;animation-delay:260ms"></span>
+              <span style="height:9px;animation-delay:380ms"></span><span style="height:6px;animation-delay:500ms"></span>
+            </div>
+          </div>
+        </div>
+        <div class="elena-audio-transcript" id="elenaAudioTranscript">
+          <strong>Doña Elena (nota de voz):</strong> "Hola, Dios te bendiga. Soy Doña Elena Morales aquí desde mi mesa en Cholula, Puebla. Si llegaste hasta aquí no es casualidad; mándame con toda confianza la foto de tu palma derecha por WhatsApp, aunque sea mano de trabajo pesado, y yo misma te la marco gratis y en privado."
+        </div>
+      </div>
+      <div class="bento-metrics">
+        <div class="metric-cell">
+          <div class="metric-val">Desde 1992</div>
+          <div class="metric-lbl">34 años guiando</div>
+        </div>
+        <div class="metric-cell">
+          <div class="metric-val">+4,800</div>
+          <div class="metric-lbl">Hogares en México</div>
+        </div>
+        <div class="metric-cell">
+          <div class="metric-val">100% Luz</div>
+          <div class="metric-lbl">Cero brujería</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2-Tap Fluid Diagnostic Box -->
+    <section class="diag-card enter d-4" id="diagnostico">
+      <div class="slots-strip">
+        <span class="slots-dot"></span>
+        <span id="mxScheduleStrip"><strong>Mesa encendida hoy en Cholula:</strong> Doña Elena revisa máximo 18 palmas hoy (hora CDMX) · <em id="slotsLeftTxt">Quedan 4 lugares libres</em></span>
+      </div>
+
+      <div class="progress-track">
+        <div class="progress-fill" id="diagProgress"></div>
+      </div>
+
+      <!-- Step 1 -->
+      <div id="pane1" class="step-pane">
+        <div class="diag-kicker">Paso 1 de 2 · Diagnóstico sin costo</div>
+        <h3 class="diag-q">¿Dónde sientes hoy la traba más pesada en tu vida?</h3>
+        <div class="choice-stack">
+          <button class="choice-btn" onclick="goStep2('el dinero llega pero se me va como agua en imprevistos')">
+            <span>El dinero entra y se esfuma en gastos imprevistos</span>
+            <span class="choice-chevron">›</span>
+          </button>
+          <button class="choice-btn" onclick="goStep2('traigo un cansancio pesado en la espalda, desvelo y envidia cercana')">
+            <span>Cansancio raro en espalda, insomnio a las 3 am y envidia</span>
+            <span class="choice-chevron">›</span>
+          </button>
+          <button class="choice-btn" onclick="goStep2('siento frialdad, discusiones o bloqueo dentro de mi hogar')">
+            <span>Frialdad, pleitos o distanciamiento en mi pareja / casa</span>
+            <span class="choice-chevron">›</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Step 2 -->
+      <div id="pane2" class="step-pane hidden">
+        <div class="diag-kicker">Paso 2 de 2 · Mira el centro de tu palma derecha</div>
+        <h3 class="diag-q">¿Qué marca notas al abrir tu mano bajo la luz?</h3>
+        <div class="choice-stack">
+          <button class="choice-btn" onclick="goStep3('veo un pequeño cruce en X en el centro')">
+            <span>Veo un pequeño cruce ("X") entre las líneas</span>
+            <span class="choice-chevron">›</span>
+          </button>
+          <button class="choice-btn" onclick="goStep3('veo una línea cortada o dividida')">
+            <span>Veo la línea central cortada o rota</span>
+            <span class="choice-chevron">›</span>
+          </button>
+          <button class="choice-btn" onclick="goStep3('no estoy segura(o) y prefiero mandarle foto clara')">
+            <span>No estoy seguro(a), quiero mandarte la foto</span>
+            <span class="choice-chevron">›</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Step 3: Ready CTA (Direct & Human, zero automated Folio/spinner) -->
+      <div id="pane3" class="step-pane hidden" style="text-align:center;">
+        <div id="pane3Ready">
+          <div class="folio-badge">✓ Listo, ya anoté lo que me contaste</div>
+          <h3 class="diag-q" style="margin-bottom:6px;">Mándame la foto de tu palma derecha por WhatsApp</h3>
+          <p style="font-size:14px;color:var(--ink-secondary);margin-bottom:4px;">
+            Si gustas escribe tu primer nombre (opcional) y toca el botón verde para abrir mi WhatsApp personal.
+          </p>
+
+          <div class="folio-box">
+            <div class="folio-row">
+              <span>Tu mensaje para Doña Elena:</span>
+              <strong id="folioNamePreview">Consulta privada</strong>
+            </div>
+            <div class="folio-summary" id="folioSummary"></div>
+            <input
+              type="text"
+              id="leadFirstName"
+              class="folio-input"
+              maxlength="28"
+              placeholder="Tu primer nombre (ej. Lupita, Carlos...)"
+              oninput="updateLeadName(this.value)"
+            />
+          </div>
+
+          <div class="photo-tips-grid" aria-label="Cómo tomar la foto de tu palma">
+            <div class="photo-tip-card">
+              <div class="photo-tip-ico">✋</div>
+              <div class="photo-tip-ttl">Mano derecha</div>
+              <div class="photo-tip-sub">Sin pena si es mano de trabajo</div>
+            </div>
+            <div class="photo-tip-card">
+              <div class="photo-tip-ico">☀️</div>
+              <div class="photo-tip-ttl">Luz natural</div>
+              <div class="photo-tip-sub">Sin flash directo sobre la piel</div>
+            </div>
+            <div class="photo-tip-card">
+              <div class="photo-tip-ico">🔒</div>
+              <div class="photo-tip-ttl">100% Privado</div>
+              <div class="photo-tip-sub">Tu foto se borra al terminar</div>
+            </div>
+          </div>
+
+          <a id="finalWppBtn" href="#" class="wpp-big-btn" onclick="fireLeadPixel()">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.82 14.01c-.24.68-1.41 1.3-1.95 1.38-.5.08-1.13.11-1.83-.11-.42-.13-.97-.31-1.67-.61-2.94-1.27-4.86-4.23-5.01-4.43-.15-.2-1.2-1.59-1.2-3.04 0-1.45.76-2.16 1.03-2.46.27-.3.59-.37.79-.37.2 0 .4 0 .57.01.18.01.43-.07.67.51.24.59.84 2.04.91 2.19.07.15.12.32.02.52-.1.2-.15.32-.3.49-.15.17-.31.38-.44.51-.15.15-.3.31-.13.61.17.3.76 1.25 1.63 2.02 1.12.99 2.06 1.3 2.36 1.45.3.15.47.12.64-.07.17-.2.74-.86.94-1.16.2-.3.4-.25.67-.15.27.1 1.73.81 2.02.96.3.15.49.22.57.35.07.12.07.72-.17 1.4z"/>
+            </svg>
+            <span id="finalWppBtnLabel">Abrir WhatsApp de Doña Elena</span>
+          </a>
+          <div class="trust-shield-bar">
+            <span>✓ Gratis por WhatsApp</span>
+            <span>·</span>
+            <span>No pedimos tarjeta ni suscripciones</span>
+            <span>·</span>
+            <span>Tu foto se borra al terminar</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- REAL NATIVE WHATSAPP CHAT TESTIMONIALS -->
+    <section class="reveal" id="testimonios">
+      <div class="section-head">
+        <h2>Mensajes reales en mi WhatsApp</h2>
+        <p>Toca cada ciudad para leer su caso o toca cualquier foto para ampliarla.</p>
+      </div>
+
+      <!-- Sliding City Switcher -->
+      <div class="chat-tabs">
+        <div class="chat-tab-pill" id="chatTabPill"></div>
+        <button class="chat-tab-btn active" onclick="switchChat(0)" id="cBtn0">
+          <img src="assets/wpp-marisol-raw.jpg" alt="" class="tab-mini-av" />
+          <span>Guadalajara</span>
+        </button>
+        <button class="chat-tab-btn" onclick="switchChat(1)" id="cBtn1">
+          <img src="assets/wpp-roberto-raw.jpg" alt="" class="tab-mini-av" />
+          <span>Monterrey</span>
+        </button>
+        <button class="chat-tab-btn" onclick="switchChat(2)" id="cBtn2">
+          <img src="assets/wpp-carmen-raw.jpg" alt="" class="tab-mini-av" />
+          <span>Puebla</span>
+        </button>
+      </div>
+
+      <!-- Native WhatsApp UI Window -->
+      <div class="wpp-phone">
+        <div class="wpp-topbar">
+          <div class="wpp-top-left">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3">
+              <path d="M19 12H5M12 19l-7-7 7-7"/>
+            </svg>
+            <img id="wppHeaderAv" src="assets/wpp-marisol-raw.jpg" alt="Cliente" class="wpp-client-av" />
+            <div>
+              <div class="wpp-contact-name" id="wppHeaderName">Marisol G. (Guadalajara)</div>
+              <div class="wpp-contact-state">en línea</div>
+            </div>
+          </div>
+          <div class="wpp-top-icons">
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor"><path d="M17 10.5V7c0-.55-.45-1-1-1H4c-.55 0-1 .45-1 1v10c0 .55.45 1 1 1h12c.55 0 1-.45 1-1v-3.5l4 4v-11l-4 4z"/></svg>
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+          </div>
+        </div>
+
+        <div class="wpp-body" id="wppChatBody">
+          <!-- Populated dynamically with crisp WhatsApp bubbles -->
+        </div>
+
+        <div class="wpp-bottom-bar">
+          <div class="wpp-fake-input">Mensaje</div>
+          <div class="wpp-mic-circle">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M12 14c1.66 0 3-1.34 3-3V5c0-1.66-1.34-3-3-3S9 3.34 9 5v6c0 1.66 1.34 3 3 3zm5.91-3c-.49 0-.9.36-.98.85C16.52 14.2 14.47 16 12 16s-4.52-1.8-4.93-4.15c-.08-.49-.49-.85-.98-.85-.61 0-1.09.54-1 1.14.49 3 2.89 5.35 5.91 5.78V20c0 .55.45 1 1 1s1-.45 1-1v-2.08c3.02-.43 5.42-2.78 5.91-5.78.1-.6-.39-1.14-1-1.14z"/>
+            </svg>
+          </div>
+        </div>
+      </div>
+
+      <!-- ARCHIVO DE MENSAJES REALES DE WHATSAPP EN MÉXICO -->
+      <div class="wall-wrap">
+        <div class="wall-header-bar">
+          <div>
+            <h3 style="font-family:Georgia,serif;font-size:19.5px;color:var(--ink);">Mensajes que me han escrito</h3>
+            <div style="font-size:12.8px;color:var(--ink-secondary);">Personas de distintos estados que hicieron sus 7 noches en casa</div>
+          </div>
+          <span class="wall-count-pill">WhatsApp real</span>
+        </div>
+
+        <div class="wall-filters" role="tablist" aria-label="Filtrar testimonios por motivo">
+          <button class="wall-filter-btn active" onclick="filterWall('todos', this)">Todos (18)</button>
+          <button class="wall-filter-btn" onclick="filterWall('dinero', this)">Dinero y trabajo (7)</button>
+          <button class="wall-filter-btn" onclick="filterWall('envidia', this)">Envidia y cansancio (6)</button>
+          <button class="wall-filter-btn" onclick="filterWall('hogar', this)">Casa y pareja (5)</button>
+        </div>
+
+        <div class="wall-grid" id="wppWallGrid"></div>
+
+        <div class="wall-actions">
+          <button class="wall-more-btn" id="wallMoreBtn" onclick="loadMoreWall()">
+            Ver más mensajes de WhatsApp ↓
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- How It Works -->
+    <section class="reveal">
+      <div class="section-head">
+        <h2>Así de sencillo es tu proceso hoy</h2>
+      </div>
+      <div class="how-list">
+        <div class="how-item">
+          <div class="how-num">1</div>
+          <div>
+            <strong style="font-size:15px;">Envías foto de tu palma derecha</strong>
+            <p style="font-size:13.8px;color:var(--ink-secondary);margin-top:2px;">Por WhatsApp privado con luz natural de tu casa y tu primer nombre.</p>
+          </div>
+        </div>
+        <div class="how-item">
+          <div class="how-num">2</div>
+          <div>
+            <strong style="font-size:15px;">Recibes tu misma foto marcada sin costo</strong>
+            <p style="font-size:13.8px;color:var(--ink-secondary);margin-top:2px;">Doña Elena te señala con rojo dónde está el corte y qué lo provocó.</p>
+          </div>
+        </div>
+        <div class="how-item">
+          <div class="how-num">3</div>
+          <div>
+            <strong style="font-size:15px;">Empiezas tu apertura en casa esta misma noche</strong>
+            <p style="font-size:13.8px;color:var(--ink-secondary);margin-top:2px;">Si decides hacer tus 7 noches, recibes tu Carta-Guía con tu nombre, tus oraciones y la entrada a nuestro grupo de oración en WhatsApp.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- What's Included Naturally (Carta-Guía, Oraciones & Comunidad en WhatsApp) -->
+    <section class="reveal" id="comunidad">
+      <div class="section-head">
+        <h2>Acompañamiento, cartas y grupo de oración</h2>
+        <p style="font-size:14px;color:var(--ink-secondary);margin-top:4px;">Quienes hacen su Apertura de 7 Noches no se quedan solos con un papel: caminamos juntos en oración.</p>
+      </div>
+      <div class="how-list">
+        <div class="how-item">
+          <div class="how-num" style="background:var(--gold-soft);color:#7A551C;border:1px solid var(--gold-border);">✦</div>
+          <div>
+            <strong style="font-size:15px;">Tu Carta-Guía personalizada de 7 Noches</strong>
+            <p style="font-size:13.8px;color:var(--ink-secondary);margin-top:2px;">Preparada con tu nombre según lo que salió en tu palma, con los pasos sencillos de cada noche (vaso de agua limpia, sal y veladora blanca).</p>
+          </div>
+        </div>
+        <div class="how-item">
+          <div class="how-num" style="background:var(--gold-soft);color:#7A551C;border:1px solid var(--gold-border);">✦</div>
+          <div>
+            <strong style="font-size:15px;">Oraciones y Salmos para rezar en casa</strong>
+            <p style="font-size:13.8px;color:var(--ink-secondary);margin-top:2px;">Las oraciones completas (Salmo 91, Salmo 23 y cierre de caminos cerrados) listas para leer o escuchar por nota de voz antes de dormir.</p>
+          </div>
+        </div>
+        <div class="how-item">
+          <div class="how-num" style="background:#E7F7EE;color:#0E6B37;border:1px solid rgba(27,154,80,0.28);">✦</div>
+          <div>
+            <strong style="font-size:15px;">Círculo de Oración en WhatsApp (grupo privado)</strong>
+            <p style="font-size:13.8px;color:var(--ink-secondary);margin-top:2px;">Nuestra comunidad silenciosa de familias de todo México: solo yo envío la oración de la mañana y la bendición de la noche, sin cadenas, sin ruido y con respeto total a tu privacidad.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Anti-Fear Mexican Catholic FAQ -->
+    <section class="reveal" id="preguntas">
+      <div class="section-head">
+        <h2>Preguntas frecuentes antes de escribirme</h2>
+      </div>
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>
+            <span>¿De verdad es gratis que Doña Elena revise la foto de mi mano?</span>
+            <span class="faq-chev">›</span>
+          </summary>
+          <div class="faq-ans">
+            Sí, al 100%. No pedimos tarjeta ni cobramos suscripciones ocultas: me mandas tu primer nombre y foto de tu palma derecha, y yo misma te devuelvo tu foto marcada explicándote dónde está el nudo sin cobrarte un peso. Solo si después decides hacer la Apertura de 7 Noches en tu casa hay una pequeña ofrenda simbólica (por transferencia SPEI o depósito en OXXO) que incluye tu Carta-Guía personalizada, tus oraciones y la entrada al grupo privado de oración en WhatsApp.
+          </div>
+        </details>
+        <details class="faq-item">
+          <summary>
+            <span>Soy católica(o)... ¿esto tiene algo de brujería o magia oscura?</span>
+            <span class="faq-chev">›</span>
+          </summary>
+          <div class="faq-ans">
+            Para nada, jamás trabajo con brujería, amarres ni cosas oscuras. Todo se hace con fe en Dios, la Virgen, lectura de Salmos limpios en casa (Salmo 91 y Salmo 23), agua natural y tu veladora blanca de vaso. Por eso tantas señoras y familias católicas de todo México confían en mi guía.
+          </div>
+        </details>
+        <details class="faq-item">
+          <summary>
+            <span>¿Cómo debo tomar la foto de mi palma derecha?</span>
+            <span class="faq-chev">›</span>
+          </summary>
+          <div class="faq-ans">
+            Abre tu mano derecha con los dedos relajados bajo la luz de un foco o cerca de una ventana (evita el flash directo para que no brille la piel). Con eso ya alcanzo a ver todas tus líneas centrales con claridad.
+          </div>
+        </details>
+        <details class="faq-item">
+          <summary>
+            <span>¿Mi foto y lo que platiquemos es confidencial?</span>
+            <span class="faq-chev">›</span>
+          </summary>
+          <div class="faq-ans">
+            Completamente privado en mi WhatsApp personal. Tu foto se borra en cuanto termino de revisar tus líneas y nadie más la ve; jamás comparto fotos de manos ni apellidos reales sin permiso explícito.
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <footer>
+      Doña Elena Morales · Guía Tradicional de Fe y Oración en Casa<br />
+      Cholula, Puebla · Atención confidencial por WhatsApp para todo México.
+    </footer>
+  </div>
+
+  <!-- WhatsApp Photo Zoom Lightbox -->
+  <div class="wpp-lightbox" id="wppLightbox" role="dialog" aria-modal="true" aria-label="Vista ampliada de foto" onclick="closeLightbox(event)">
+    <div class="wpp-lb-card" onclick="event.stopPropagation()">
+      <div class="wpp-lb-bar">
+        <div>
+          <div id="lbTitle" style="font-size:14.5px;font-weight:700;"></div>
+          <div id="lbSub" style="font-size:12px;color:rgba(255,255,255,0.72);"></div>
+        </div>
+        <button class="wpp-lb-close" onclick="closeLightbox()" aria-label="Cerrar imagen">✕</button>
+      </div>
+      <img id="lbImg" src="" alt="Vista ampliada" class="wpp-lb-img" />
+    </div>
+  </div>
+
+  <!-- Smart Mobile Sticky CTA Bar -->
+  <div class="sticky-cta-bar" id="stickyCtaBar" aria-hidden="true">
+    <div class="sticky-cta-inner">
+      <div class="sticky-cta-meta">
+        <div class="sticky-cta-title">Doña Elena Morales · Cholula</div>
+        <div class="sticky-cta-sub" id="stickySubTxt">Revisión gratuita · Quedan 4 lugares</div>
+      </div>
+      <a href="#diagnostico" class="sticky-cta-btn" id="stickyCtaBtn" onclick="handleStickyClick(event)">
+        Revisar mi palma gratis →
+      </a>
+    </div>
+  </div>
+
+  <script>
+    // WhatsApp target number (?wpp=521XXXXXXXXXX)
+    const DEFAULT_WPP = "5215500000000";
+    const qs = new URLSearchParams(window.location.search);
+    const wppPhone = (qs.get("wpp") || DEFAULT_WPP).replace(/\D/g, "");
+
+    // 1. Interactive Palm Line Explorer
+    const PALM_MODES = [
+      {
+        desc: "<strong>Línea corrida (Camino Abierto):</strong> el esfuerzo rinde y el descanso en casa es ligero.",
+        tag: "Sano",
+        cls: "stage-tag tag-green"
+      },
+      {
+        desc: "<strong>Línea rota en el centro:</strong> fuga constante; el dinero entra pero se va en urgencias.",
+        tag: "Fuga",
+        cls: "stage-tag tag-amber"
+      },
+      {
+        desc: "<strong>Cruce en \"X\" central:</strong> bloqueo por envidia cercana y pesadez en espalda.",
+        tag: "Alerta",
+        cls: "stage-tag tag-red"
+      }
+    ];
+
+    function selectPalmType(idx) {
+      document.getElementById("palmSegPill").style.transform = `translateX(${idx * 100}%)`;
+      [0, 1, 2].forEach(i => document.getElementById("pTab" + i).classList.toggle("active", i === idx));
+
+      const svgA = document.getElementById("svgTypeA");
+      const svgB = document.getElementById("svgTypeB");
+      const svgC = document.getElementById("svgTypeC");
+
+      svgA.classList.toggle("trace-hidden", idx !== 0);
+      svgB.style.opacity = idx === 1 ? "1" : "0";
+      svgC.style.opacity = idx === 2 ? "1" : "0";
+
+      document.getElementById("stageDesc").innerHTML = PALM_MODES[idx].desc;
+      const tag = document.getElementById("stageTag");
+      tag.textContent = PALM_MODES[idx].tag;
+      tag.className = PALM_MODES[idx].cls;
+    }
+
+    // 2. Smooth 2-Step Morphing Diagnostic Funnel + Folio Reservation
+    let userPain = "";
+    let userMark = "";
+    let leadFirstName = "";
+    let quizCompleted = false;
+    let step3Timer = null;
+    const _now = new Date();
+    const sessionFolio = `EM-${String(_now.getMonth() + 1).padStart(2, "0")}${String(_now.getDate()).padStart(2, "0")}-${18 + Math.floor(Math.random() * 76)}`;
+
+    function buildWppUrl() {
+      const namePart = leadFirstName ? `Soy ${leadFirstName}. ` : "";
+      const text = `Hola Doña Elena, bendiciones. ${namePart}Vi su página: hoy siento que ${userPain} y en mi palma derecha ${userMark}. ¿Le puedo enviar la foto de mi mano derecha para que la revise?`;
+      return `https://wa.me/${wppPhone}?text=${encodeURIComponent(text)}`;
+    }
+
+    function updateLeadName(val) {
+      leadFirstName = (val || "").trim();
+      document.getElementById("folioNamePreview").textContent = leadFirstName || "Consulta privada";
+      document.getElementById("finalWppBtn").href = buildWppUrl();
+      document.getElementById("finalWppBtnLabel").textContent = leadFirstName
+        ? `Abrir WhatsApp de Doña Elena (${leadFirstName})`
+        : "Abrir WhatsApp de Doña Elena";
+      syncStickyBar();
+    }
+
+    function transitionPane(fromId, toId, progressScale) {
+      const fromEl = document.getElementById(fromId);
+      const toEl = document.getElementById(toId);
+      document.getElementById("diagProgress").style.transform = `scaleX(${progressScale})`;
+
+      fromEl.classList.add("leaving");
+      setTimeout(() => {
+        fromEl.classList.add("hidden");
+        fromEl.classList.remove("leaving");
+
+        toEl.classList.remove("hidden");
+        toEl.classList.add("entering");
+        requestAnimationFrame(() => {
+          requestAnimationFrame(() => {
+            toEl.classList.remove("entering");
+          });
+        });
+      }, 190);
+    }
+
+    function goStep2(pain) {
+      userPain = pain;
+      transitionPane("pane1", "pane2", 0.72);
+    }
+
+    function goStep3(mark) {
+      userMark = mark;
+      document.getElementById("finalWppBtn").href = buildWppUrl();
+      document.getElementById("folioSummary").textContent = `Motivo: ${userPain} · Marca: ${userMark}`;
+      transitionPane("pane2", "pane3", 1.0);
+      quizCompleted = true;
+      syncStickyBar();
+    }
+
+    function fireLeadPixel() {
+      if (typeof window.fbq === "function") window.fbq("track", "Contact");
+      if (typeof window.ttq === "object" && typeof window.ttq.track === "function") window.ttq.track("Contact");
+    }
+
+    // 3. Authentic Native WhatsApp Conversations Data
+    const BLUE_TICKS = `<svg width="16" height="11" viewBox="0 0 16 11" fill="none"><path d="M11.07.66L4.88 6.85 2.3 4.27.9 5.68l3.98 3.98 7.6-7.6L11.07.66zm3.8 0L8.68 6.85l-.93-.93-1.41 1.41 2.34 2.34 7.6-7.6-1.41-1.41z" fill="#53BDEB"/></svg>`;
+
+    const CHATS = [
+      {
+        name: "Marisol G. · Guadalajara",
+        avatar: "assets/wpp-marisol-raw.jpg",
+        chip: "5 días después",
+        messages: [
+          {
+            dir: "in",
+            quote: { who: "Doña Elena Morales", text: "📷 Foto · Mira dónde marqué el cruce en tu palma", thumb: "assets/wpp-palma-anexo.jpg" },
+            text: "buenas noches doña elena 😳 si me dio escalofrio cuando vi la marca roja",
+            time: "9:42 p. m."
+          },
+          {
+            dir: "in",
+            text: "justo hace como 3 meses le preste dinero a una prima y desde ahi todo se nos empezo a trabar en el local",
+            time: "9:42 p. m."
+          },
+          {
+            dir: "out",
+            voice: {
+              src: "assets/wpp-nota-marisol.mp3",
+              duration: "0:12",
+              transcript: "Mira Marisol... acabo de acercar la foto de tu palma frente a mi veladora. Tienes línea de mujer muy trabajadora, pero ese cruce cerrado justo en el centro es un nudo de fuga por envidia de alguien cercano a quien ayudaste."
+            },
+            time: "9:44 p. m."
+          },
+          {
+            dir: "out",
+            text: "Así pasa cuando hay envidia cerca de la mesa, Marisol. Empieza hoy mismo con tu vaso de agua limpia y la Noche 1 🙏",
+            time: "9:44 p. m."
+          },
+          { chip: "5 días después" },
+          {
+            dir: "in",
+            text: "doña elena buenas tardes!! hoy x fin nos liquidaron un pedido q teniamos parado desde hace meses 😭🙏",
+            time: "6:18 p. m."
+          },
+          {
+            dir: "in",
+            text: "y la vdd llevo 3 noches durmiendo bn agusto sin esa pesadez, dios la bendiga mucho",
+            time: "6:19 p. m."
+          }
+        ]
+      },
+      {
+        name: "Roberto M. · Monterrey",
+        avatar: "assets/wpp-roberto-raw.jpg",
+        messages: [
+          {
+            dir: "in",
+            quote: { who: "Doña Elena Morales", text: "📷 Foto · Revisión de tu palma derecha", thumb: "assets/wpp-palma-anexo.jpg" },
+            text: "le soy franco sra elena yo no creo mucho en esto pero mi esposa me insistio q le mandara la foto",
+            time: "11:12 p. m."
+          },
+          {
+            dir: "in",
+            text: "y ps lo de despertarme a las 3 am y el dolor de espalda si le atino exacto",
+            time: "11:12 p. m."
+          },
+          {
+            dir: "out",
+            text: "Roberto, aunque seas escéptico mira ese corte debajo del centro de tu mano: por eso despiertas de madrugada con la espalda pesada y los pagos del taller detenidos.",
+            time: "11:13 p. m."
+          },
+          {
+            dir: "out",
+            text: "No tienes que creerme a mí, solo pon tu vaso de agua junto a tu cama y haz tus 7 noches con fe en Dios.",
+            time: "11:14 p. m."
+          },
+          { chip: "4 días después" },
+          {
+            dir: "in",
+            text: "buenos dias sra elena solo pa avisarle q ayer si me autorizaron la chamba grande del taller q estaba parada",
+            time: "10:06 a. m."
+          },
+          {
+            dir: "in",
+            text: "gracias x atenderme sin rodeos",
+            time: "10:07 a. m."
+          }
+        ]
+      },
+      {
+        name: "Carmen R. · Puebla",
+        avatar: "assets/wpp-carmen-raw.jpg",
+        messages: [
+          {
+            dir: "in",
+            text: "muchas gracias x revisar mi mano gratis doña elena 🙏 ya le deposite los 197 en oxxo le mando el ticket",
+            time: "8:19 p. m."
+          },
+          {
+            dir: "out",
+            text: "Recibido hija, Dios multiplique tu fe. Aquí arriba quedó tu Carta-Guía de 7 Noches con tu nombre. Haz la Noche 1 antes de acostarte.",
+            time: "8:21 p. m."
+          },
+          { chip: "6 días después" },
+          {
+            dir: "in",
+            photo: {
+              src: "assets/wpp-vaso-celular.jpg",
+              caption: "Foto enviada por Carmen · Vaso con agua al amanecer"
+            },
+            text: "buen dia doña elena fijese q las primeras 2 noches el vaso amanecio lleno de burbujitas y ya hoy amanecio clarito",
+            time: "9:04 a. m."
+          },
+          {
+            dir: "in",
+            text: "y esta quincena si nos rindio el gasto en la casa sin q saliera ningun imprevisto gracias de corazon 🤍",
+            time: "9:05 a. m."
+          }
+        ]
+      }
+    ];
+
+    let activeVoiceTimer = null;
+    let activeWppAudio = null;
+
+    function stopAllWppVoices() {
+      if (activeVoiceTimer) {
+        clearInterval(activeVoiceTimer);
+        activeVoiceTimer = null;
+      }
+      if (activeWppAudio) {
+        activeWppAudio.pause();
+        activeWppAudio.currentTime = 0;
+        activeWppAudio = null;
+      }
+      document.querySelectorAll(".wpp-voice-wrap").forEach(w => {
+        const b = w.querySelector(".wpp-bars");
+        const pBtn = w.querySelector(".wpp-play-btn");
+        const dEl = w.querySelector(".voice-dur");
+        if (b) b.classList.remove("playing");
+        if (pBtn) pBtn.innerHTML = `<svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>`;
+        if (dEl) dEl.textContent = w.getAttribute("data-orig-dur") || "0:12";
+      });
+    }
+
+    function renderVoiceBubble(voiceObj) {
+      const durationStr = voiceObj.duration || "0:12";
+      const transcriptText = voiceObj.transcript || "";
+      const srcAttr = voiceObj.src ? `data-audio-src="${voiceObj.src}"` : "";
+      const heights = [35,55,80,45,95,70,40,85,100,60,45,75,90,50,65,95,70,40,80,60,45,85,55,40];
+      const barsHtml = heights.map((h, i) => `<span style="height:${h}%;animation-delay:${i * 35}ms"></span>`).join("");
+      const transHtml = transcriptText ? `
+        <button type="button" class="wpp-trans-toggle" onclick="toggleTranscript(this)">✨ Ver transcripción de nota de voz</button>
+        <div class="wpp-transcript">
+          <div class="wpp-transcript-head">Transcripción de la nota de voz de Doña Elena</div>
+          "${transcriptText}"
+        </div>
+      ` : "";
+      return `
+        <div class="wpp-voice-wrap" data-orig-dur="${durationStr}" ${srcAttr}>
+          <div class="wpp-voice">
+            <button type="button" class="wpp-play-btn" onclick="toggleFakePlay(this)" aria-label="Reproducir nota de voz">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+            </button>
+            <div style="flex:1;">
+              <div class="wpp-bars">${barsHtml}</div>
+              <div style="font-size:10.5px;color:#667781;margin-top:2px;" class="voice-dur">${durationStr}</div>
+            </div>
+            <div class="wpp-voice-av">
+              <img src="assets/dona-elena-retrato.jpg" alt="Doña Elena" />
+              <span class="wpp-mic-badge">🎤</span>
+            </div>
+          </div>
+          ${transHtml}
+        </div>
+      `;
+    }
+
+    function toggleTranscript(btn) {
+      const wrap = btn.closest(".wpp-voice-wrap");
+      const box = wrap.querySelector(".wpp-transcript");
+      if (!box) return;
+      const open = box.classList.toggle("open");
+      btn.textContent = open ? "Ocultar transcripción" : "✨ Ver transcripción de nota de voz";
+    }
+
+    function toggleFakePlay(btn) {
+      const wrap = btn.closest(".wpp-voice-wrap");
+      const bars = wrap.querySelector(".wpp-bars");
+      const dur = wrap.querySelector(".voice-dur");
+      const origDur = wrap.getAttribute("data-orig-dur") || "0:12";
+      const audioSrc = wrap.getAttribute("data-audio-src");
+      const wasPlaying = bars.classList.contains("playing");
+
+      stopAllWppVoices();
+
+      if (!wasPlaying) {
+        bars.classList.add("playing");
+        btn.innerHTML = `<svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/></svg>`;
+        if (audioSrc) {
+          const audio = new Audio(audioSrc);
+          activeWppAudio = audio;
+          audio.ontimeupdate = () => {
+            const s = Math.floor(audio.currentTime || 0);
+            dur.textContent = "0:" + (s < 10 ? "0" + s : s);
+          };
+          audio.onended = () => stopAllWppVoices();
+          audio.play().catch(() => {
+            const box = wrap.querySelector(".wpp-transcript");
+            if (box) box.classList.add("open");
+            stopAllWppVoices();
+          });
+        } else {
+          const box = wrap.querySelector(".wpp-transcript");
+          const tBtn = wrap.querySelector(".wpp-trans-toggle");
+          if (box) box.classList.add("open");
+          if (tBtn) tBtn.textContent = "Ocultar transcripción";
+          let sec = 1;
+          dur.textContent = "0:01";
+          activeVoiceTimer = setInterval(() => {
+            sec++;
+            if (sec > 12) {
+              stopAllWppVoices();
+              return;
+            }
+            dur.textContent = "0:" + (sec < 10 ? "0" + sec : sec);
+          }, 1000);
+        }
+      }
+    }
+
+    function switchChat(idx) {
+      stopAllWppVoices();
+      document.getElementById("chatTabPill").style.transform = `translateX(${idx * 100}%)`;
+      [0, 1, 2].forEach(i => document.getElementById("cBtn" + i).classList.toggle("active", i === idx));
+
+      const chat = CHATS[idx];
+      document.getElementById("wppHeaderName").textContent = chat.name;
+      const headerAv = document.getElementById("wppHeaderAv");
+      headerAv.src = chat.avatar;
+      headerAv.setAttribute("data-lb-src", chat.avatar);
+      headerAv.setAttribute("data-lb-title", chat.name);
+      headerAv.setAttribute("data-lb-sub", "Foto de perfil real en WhatsApp");
+
+      const body = document.getElementById("wppChatBody");
+      let html = `<div class="wpp-encrypt">🔒 Los mensajes están cifrados de extremo a extremo. Nadie fuera de este chat puede leerlos.</div>`;
+
+      chat.messages.forEach((m, i) => {
+        if (m.chip) {
+          html += `<div class="wpp-date-chip">${m.chip}</div>`;
+          return;
+        }
+        const cls = m.dir === "in" ? "wpp-msg wpp-in" : "wpp-msg wpp-out";
+        const delay = i * 55;
+        let inner = "";
+        if (m.quote) {
+          inner += `
+            <div class="wpp-quote">
+              <div>
+                <span class="wpp-quote-name">${m.quote.who}</span>
+                <span>${m.quote.text}</span>
+              </div>
+              <img src="${m.quote.thumb}" alt="Palma marcada" class="wpp-quote-thumb" data-lb-src="${m.quote.thumb}" data-lb-title="Ejemplo de palma marcada" data-lb-sub="${chat.name}" />
+            </div>
+          `;
+        }
+        if (m.photo) {
+          inner += `<img src="${m.photo.src}" alt="${m.photo.caption}" class="wpp-attached-photo" data-lb-src="${m.photo.src}" data-lb-title="${chat.name}" data-lb-sub="${m.photo.caption}" />`;
+        }
+        if (m.voice) {
+          inner += renderVoiceBubble(m.voice);
+        } else {
+          inner += `<span>${m.text}</span>`;
+        }
+        const ticks = m.dir === "out" ? BLUE_TICKS : "";
+        inner += `<span class="wpp-meta"><span>${m.time}</span>${ticks}</span>`;
+        html += `<div class="${cls}" style="animation-delay:${delay}ms">${inner}</div>`;
+      });
+
+      body.innerHTML = html;
+    }
+
+    // Initialize Chat 0 & Scroll Observer
+    switchChat(0);
+
+    // 4. 18 Raw, Natural Mexican WhatsApp Messages (varied tone, realistic typing, mixed real/private avatars)
+    const BLANK_AV_SVG = "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23DFE5E7'/%3E%3Ccircle cx='32' cy='25' r='11' fill='%23FFFFFF'/%3E%3Cpath d='M12 58c0-11 9-18 20-18s20 7 20 18' fill='%23FFFFFF'/%3E%3C/svg%3E";
+
+    const WALL_MESSAGES = [
+      { cat: "dinero", av: "assets/avatars/raw_01.jpg", who: "Lupita H.", city: "León, Gto.", time: "8:41 p. m.", text: "buenas noches doña elena solo pa avisarle q mi puesto de zapatos volvio a vender bn este fin de semana 🙏 llevaba semanas sin sacar ni la renta", reply: "Bendito sea Dios Lupita, no sueltes tu vaso de agua las últimas noches 🤍" },
+      { cat: "envidia", av: "blank", photo: "assets/wpp-vaso-celular.jpg", who: "Verónica S.", city: "Ecatepec, EdoMéx", time: "7:14 a. m.", text: "sra elena amanecio el vaso lleno de burbujas gruesas 😳 pero x primera vez en meses no me desperte a las 3 am ni traigo el nudo en la nuca", reply: "El agua recogió esa pesadez hija, tírala en agua corriente y pon agua fresca hoy." },
+      { cat: "hogar", av: "assets/avatars/raw_02.jpg", who: "Paty M.", city: "Querétaro", time: "9:22 p. m.", text: "gracias doña elena mi esposo llevaba semanas llegando de malas x todo y hoy hasta cenamos tranquilos con los niños, se siente otra paz en la casa" },
+      { cat: "dinero", av: "blank", who: "Juan Carlos", city: "Tijuana, B.C.", time: "5:50 p. m.", text: "buenas tardes sra elena si me sirvio gracias ayer me liberaron el pago q tenia atorado y ya pude dar lo de la tanda" },
+      { cat: "envidia", av: "assets/avatars/raw_13.jpg", photo: "assets/wpp-veladora-celular.jpg", who: "Irma F.", city: "Pachuca, Hgo.", time: "7:50 a. m.", text: "la primera noche la veladora chisporroteo mucho y el agua amanecio turbia ya hoy en la cuarta amanecio clarita y yo bn en paz gracias" },
+      { cat: "envidia", av: "assets/avatars/raw_03.jpg", who: "Rosa María V.", city: "Mérida, Yuc.", time: "10:08 a. m.", text: "oiga q impresion cuando me dijo q fue alguien a quien le di cafe en mi casa... era mi vecina tal cual. ya llevo 3 dias durmiendo de corrido gracias" },
+      { cat: "dinero", av: "assets/avatars/raw_04.jpg", who: "Miguel P.", city: "Zapopan, Jal.", time: "6:33 p. m.", text: "la vdd yo dudaba xq en internet hay mucho engaño pero ud me mando mi mano marcada rapido y esta quincena x fin no tuve gastos sorpresa en el carro" },
+      { cat: "hogar", av: "assets/avatars/raw_05.jpg", who: "Lety C.", city: "Toluca, EdoMéx", time: "9:05 p. m.", text: "mil gracias doña elena en mi casa eran puros pleitos x cualquier cosita y desde la noche 4 estamos bn tranquilos bendiciones 🙏" },
+      { cat: "dinero", av: "assets/avatars/raw_06.jpg", who: "Alma Delia", city: "Culiacán, Sin.", time: "4:19 p. m.", text: "sra elena!! me acaban de confirmar 40 charolas de comida para el sabado 😭 tenia casi un mes parada la cocina dios se lo pague" },
+      { cat: "envidia", av: "blank", who: "Silvia G.", city: "Veracruz", time: "8:12 a. m.", text: "apenas voy en la segunda noche del salmo 91 y bosteze muchisimo mientras rezaba pero amaneci bn ligerita de los hombros" },
+      { cat: "dinero", av: "assets/avatars/raw_07.jpg", who: "Héctor D.", city: "Chihuahua", time: "7:47 p. m.", text: "grax sra elena un compadre q me debia desde el año pasado me marco solito hoy pa depositarme la mitad, ni yo me la creia" },
+      { cat: "hogar", av: "assets/avatars/raw_08.jpg", who: "Tere N.", city: "Morelia, Mich.", time: "11:02 a. m.", text: "q bueno q todo es con salmos y fe en dios sin cosas raras yo soy catolica y x eso me anime. sus oraciones de la mañana en el grupo me dan mucha paz y mis hijos ya dejaron de pelear x el terreno gracias" },
+      { cat: "dinero", av: "assets/avatars/raw_09.jpg", who: "Claudia E.", city: "Cancún, Q. Roo", time: "9:55 p. m.", text: "doña elena trabajo de camarista y las propinas andaban muertas hace un mes, esta semana en 3 dias saque mas q toda la quincena pasada 🙏" },
+      { cat: "envidia", av: "assets/avatars/raw_10.jpg", who: "Fernando L.", city: "San Luis Potosí", time: "6:28 a. m.", text: "traia un dolor clavado en la espalda q ni con pomadas se quitaba y hoy amaneci al 100 pa abrir el taller, grax x revisar mi palma" },
+      { cat: "dinero", av: "blank", who: "Margarita B.", city: "Aguascalientes", time: "3:40 p. m.", text: "ya pude dar el abono de coppel q no me dejaba dormir doña elena 🙏 me cayeron 3 clientas nuevas de costura de contado" },
+      { cat: "hogar", av: "assets/avatars/raw_11.jpg", who: "Gaby O.", city: "Saltillo, Coah.", time: "10:31 p. m.", text: "mi niño de 6 años se despertaba llorando todas las madrugadas y desde q pusimos el vaso y la oracion lleva 4 noches durmiendo corrido 🤍" },
+      { cat: "envidia", av: "assets/avatars/raw_12.jpg", who: "Yolanda Z.", city: "Oaxaca", time: "9:15 a. m.", text: "ud vio en mi mano lo q nadie sabia q desde q preste dinero en diciembre mi suerte se seco, gracias x hablarme con tanta verdad" },
+      { cat: "hogar", av: "blank", who: "Beatriz A.", city: "Cuernavaca, Mor.", time: "5:12 p. m.", text: "habia mucha frialdad con mi marido pareciamos extraños, hice mis 7 noches con mi veladora blanca en silencio y hoy el solito me abrazo" }
+    ];
+
+    let currentWallCat = "todos";
+    let visibleWallCount = 6;
+
+    function renderWall() {
+      const grid = document.getElementById("wppWallGrid");
+      const btn = document.getElementById("wallMoreBtn");
+      const filtered = currentWallCat === "todos"
+        ? WALL_MESSAGES
+        : WALL_MESSAGES.filter(m => m.cat === currentWallCat);
+
+      const slice = filtered.slice(0, visibleWallCount);
+      grid.innerHTML = slice.map((m) => {
+        const isBlank = m.av === "blank";
+        const avSrc = isBlank ? BLANK_AV_SVG : m.av;
+        const lbAttr = isBlank ? "" : `data-lb-src="${avSrc}" data-lb-title="${m.who}" data-lb-sub="${m.city}"`;
+        const avStyle = isBlank ? 'style="cursor:default;"' : "";
+        const photoHtml = m.photo
+          ? `<img src="${m.photo}" alt="Foto de ${m.who}" class="wpp-attached-photo" data-lb-src="${m.photo}" data-lb-title="${m.who}" data-lb-sub="${m.city}" loading="lazy" decoding="async" />`
+          : "";
+        const replyHtml = m.reply
+          ? `<div class="wall-reply"><strong>Doña Elena:</strong> ${m.reply} <span class="wpp-meta"><span>✓✓</span></span></div>`
+          : "";
+        return `
+          <article class="wall-card">
+            <div class="wall-top">
+              <div class="wall-user">
+                <img src="${avSrc}" alt="${m.who}" class="wall-av" width="38" height="38" loading="lazy" decoding="async" ${lbAttr} ${avStyle} />
+                <div style="min-width:0;">
+                  <div class="wall-who">${m.who}</div>
+                  <div class="wall-city">${m.city}</div>
+                </div>
+              </div>
+            </div>
+            <div class="wall-bubble">
+              ${photoHtml}
+              <span>${m.text}</span>
+              <span class="wpp-meta"><span>${m.time}</span></span>
+            </div>
+            ${replyHtml}
+          </article>
+        `;
+      }).join("");
+
+      const remaining = filtered.length - slice.length;
+      if (remaining > 0) {
+        btn.style.display = "block";
+        btn.textContent = `Ver más mensajes (${remaining} más) ↓`;
+      } else if (filtered.length > 6) {
+        btn.style.display = "block";
+        btn.textContent = "Mostrar menos ↑";
+      } else {
+        btn.style.display = "none";
+      }
+    }
+
+    function filterWall(cat, btnEl) {
+      currentWallCat = cat;
+      visibleWallCount = 6;
+      document.querySelectorAll(".wall-filter-btn").forEach(b => b.classList.remove("active"));
+      btnEl.classList.add("active");
+      renderWall();
+    }
+
+    function loadMoreWall() {
+      const filtered = currentWallCat === "todos"
+        ? WALL_MESSAGES
+        : WALL_MESSAGES.filter(m => m.cat === currentWallCat);
+      if (visibleWallCount >= filtered.length) {
+        visibleWallCount = 6;
+        document.getElementById("testimonios").scrollIntoView({ behavior: "smooth" });
+      } else {
+        visibleWallCount = filtered.length;
+      }
+      renderWall();
+    }
+
+    renderWall();
+
+    // 5. WhatsApp Photo Zoom Lightbox
+    function openLightbox(src, title, sub) {
+      document.getElementById("lbImg").src = src;
+      document.getElementById("lbTitle").textContent = title || "Foto de WhatsApp";
+      document.getElementById("lbSub").textContent = sub || "";
+      document.getElementById("wppLightbox").classList.add("open");
+    }
+
+    function closeLightbox(e) {
+      if (e && e.target && e.target.id !== "wppLightbox") return;
+      document.getElementById("wppLightbox").classList.remove("open");
+    }
+
+    document.addEventListener("click", (e) => {
+      const trg = e.target.closest("[data-lb-src]");
+      if (trg) {
+        openLightbox(
+          trg.getAttribute("data-lb-src"),
+          trg.getAttribute("data-lb-title"),
+          trg.getAttribute("data-lb-sub")
+        );
+      }
+    });
+
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape") closeLightbox();
+    });
+
+    // 6. Smart Mobile Sticky CTA Bar & CDMX Dynamic Schedule
+    let mxStickyDefaultSub = "Revisión gratuita · Quedan 4 lugares";
+
+    function updateMexicoSchedule() {
+      let mxHour = 19;
+      try {
+        const parts = new Intl.DateTimeFormat("es-MX", {
+          timeZone: "America/Mexico_City",
+          hour: "numeric",
+          hour12: false
+        }).formatToParts(new Date());
+        const hPart = parts.find(p => p.type === "hour");
+        if (hPart) mxHour = parseInt(hPart.value, 10) % 24;
+      } catch (e) {}
+
+      const strip = document.getElementById("mxScheduleStrip");
+      if (!strip) return;
+
+      if (mxHour >= 6 && mxHour < 12) {
+        strip.innerHTML = '<strong>Mesa encendida esta mañana en Cholula:</strong> Doña Elena revisa máximo 18 palmas hoy (hora CDMX) · <em>Quedan 5 lugares libres</em>';
+        mxStickyDefaultSub = "Revisión gratuita hoy · Quedan 5 lugares";
+      } else if (mxHour >= 12 && mxHour < 19) {
+        strip.innerHTML = '<strong>Mesa encendida esta tarde en Cholula:</strong> Doña Elena revisa máximo 18 palmas hoy (hora CDMX) · <em>Quedan 4 lugares libres</em>';
+        mxStickyDefaultSub = "Revisión gratuita hoy · Quedan 4 lugares";
+      } else if (mxHour >= 19 && mxHour < 22) {
+        strip.innerHTML = '<strong>Mesa encendida esta noche en Cholula:</strong> últimas revisiones antes de las 9 p. m. (hora CDMX) · <em>Quedan 3 lugares libres</em>';
+        mxStickyDefaultSub = "Últimos 3 lugares hoy (hora CDMX)";
+      } else {
+        strip.innerHTML = '<strong>Agenda nocturna abierta (hora CDMX):</strong> envía tu foto ahora y Doña Elena te revisa primero mañana a las 7 a. m. · <em>Quedan 4 turnos</em>';
+        mxStickyDefaultSub = "Turnos abiertos para mañana 7 a. m.";
+      }
+      syncStickyBar();
+    }
+
+    // 7. Doña Elena Greeting Voice Note (Real MP3 when available, native transcript fallback)
+    let elenaFallbackTimer = null;
+    let elenaFallbackSec = 0;
+
+    function resetElenaGreetingUi() {
+      const bar = document.getElementById("elenaAudioBar");
+      const icon = document.getElementById("elenaPlayIcon");
+      const timeEl = document.getElementById("elenaAudioTime");
+      if (bar) bar.classList.remove("playing");
+      if (icon) icon.innerHTML = '<path d="M8 5v14l11-7z"/>';
+      if (timeEl) timeEl.textContent = "0:14";
+      if (elenaFallbackTimer) {
+        clearInterval(elenaFallbackTimer);
+        elenaFallbackTimer = null;
+      }
+      elenaFallbackSec = 0;
+    }
+
+    function toggleElenaGreeting() {
+      const bar = document.getElementById("elenaAudioBar");
+      const icon = document.getElementById("elenaPlayIcon");
+      const timeEl = document.getElementById("elenaAudioTime");
+      const tr = document.getElementById("elenaAudioTranscript");
+      const audio = document.getElementById("elenaIntroAudio");
+      if (!bar || !audio) return;
+
+      if (bar.classList.contains("playing")) {
+        audio.pause();
+        resetElenaGreetingUi();
+        return;
+      }
+
+      bar.classList.add("playing");
+      icon.innerHTML = '<rect x="6" y="5" width="4" height="14"/><rect x="14" y="5" width="4" height="14"/>';
+
+      const startFallback = () => {
+        if (tr) tr.classList.add("open");
+        elenaFallbackSec = 0;
+        timeEl.textContent = "0:00";
+        elenaFallbackTimer = setInterval(() => {
+          elenaFallbackSec++;
+          if (elenaFallbackSec > 15) {
+            resetElenaGreetingUi();
+            return;
+          }
+          timeEl.textContent = `0:${String(elenaFallbackSec).padStart(2, "0")}`;
+        }, 1000);
+      };
+
+      audio.currentTime = 0;
+      const playPromise = audio.play();
+      if (playPromise && typeof playPromise.then === "function") {
+        playPromise.then(() => {
+          audio.ontimeupdate = () => {
+            const s = Math.floor(audio.currentTime || 0);
+            timeEl.textContent = `0:${String(s).padStart(2, "0")}`;
+          };
+          audio.onended = () => resetElenaGreetingUi();
+        }).catch(() => {
+          startFallback();
+        });
+      } else {
+        startFallback();
+      }
+    }
+
+    function syncStickyBar() {
+      const btn = document.getElementById("stickyCtaBtn");
+      const sub = document.getElementById("stickySubTxt");
+      if (quizCompleted) {
+        btn.href = buildWppUrl();
+        btn.setAttribute("target", "_blank");
+        btn.textContent = leadFirstName ? `Enviar foto (${leadFirstName}) →` : "Abrir WhatsApp ahora →";
+        sub.textContent = "Tu mensaje está listo en WhatsApp";
+      } else {
+        btn.href = "#diagnostico";
+        btn.removeAttribute("target");
+        btn.textContent = "Revisar mi palma gratis →";
+        sub.textContent = mxStickyDefaultSub;
+      }
+    }
+
+    function handleStickyClick(e) {
+      if (quizCompleted) {
+        fireLeadPixel();
+        return;
+      }
+      e.preventDefault();
+      const diag = document.getElementById("diagnostico");
+      diag.scrollIntoView({ behavior: "smooth", block: "center" });
+      diag.classList.remove("pulse-focus");
+      void diag.offsetWidth;
+      diag.classList.add("pulse-focus");
+    }
+
+    function updateStickyVisibility() {
+      const diag = document.getElementById("diagnostico");
+      const bar = document.getElementById("stickyCtaBar");
+      if (!diag || !bar) return;
+      const show = diag.getBoundingClientRect().bottom < 80;
+      bar.classList.toggle("visible", show);
+      bar.setAttribute("aria-hidden", show ? "false" : "true");
+    }
+
+    window.addEventListener("scroll", updateStickyVisibility, { passive: true });
+    window.addEventListener("resize", updateStickyVisibility, { passive: true });
+    updateMexicoSchedule();
+    updateStickyVisibility();
+
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach(e => {
+        if (e.isIntersecting) {
+          e.target.classList.add("in-view");
+          io.unobserve(e.target);
+        }
+      });
+    }, { threshold: 0.16 });
+
+    document.querySelectorAll(".reveal").forEach(el => io.observe(el));
+  </script>
+</body>
+</html>
